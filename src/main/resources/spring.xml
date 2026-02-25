@@ -7,4 +7,8 @@
 <bean id="alien" class="com.kalema.Alien">
     <property name="age" value="21"></property>
 </bean>
+
+    <bean id="laptop" class="com.kalema.Laptop">
+
+    </bean>
 </beans>

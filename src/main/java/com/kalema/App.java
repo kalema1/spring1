@@ -11,6 +11,8 @@ public class App
 
         Alien obj = (Alien) context.getBean("alien");
 
+        Laptop laptop = (Laptop) context.getBean("laptop");
+
         obj.code();
         System.out.println(obj.getAge());
     }
